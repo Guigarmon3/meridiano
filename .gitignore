@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Entorno
+.env
+.env.*
+
+# Base de datos local de cuentas y alertas
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Snapshot de mercado que se publica con el portfolio
+!web/data/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
