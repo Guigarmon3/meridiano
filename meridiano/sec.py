@@ -23,7 +23,7 @@ SEC_TICKERS_URL = "https://www.sec.gov/files/company_tickers.json"
 SEC_SUBMISSIONS_URL = "https://data.sec.gov/submissions/CIK{cik}.json"
 DEFAULT_USER_AGENT = (
     "MeridianoResearch/1.0 (https://guigarmon3.online/investing/; "
-    "contact: guigarmon3@gmail.com)"
+    "contact: guigarmon3@proton.me)"
 )
 
 # Formularios que un inversor no profesional puede leer sin perderse.
