@@ -2,6 +2,10 @@
 
 **El mercado, explicado.** Un laboratorio de inversión gratuito, sin anuncios y sin muros de pago. Todo se puede leer sin registro y sin cuenta; la cartera, la watchlist y las alertas de precio viven solo en tu navegador. Cada precio, ratio y herramienta viene con su definición, su fórmula, cómo se interpreta, un ejemplo y su letra pequeña.
 
+**App:** <https://guigarmon3.online/investing/>
+
+![Meridiano — portada](docs/preview.png)
+
 > Meridiano usa **Yahoo Finance** como fuente gratuita y no oficial para acciones, ETFs, índices, divisas, materias primas y bonos. La interfaz refresca sola las cotizaciones visibles cada 15-30 segundos, pero Yahoo puede seguir sirviendo acciones, ETFs e índices con 15-20 minutos de retraso. **Cripto va aparte:** BTC, ETH, SOL, XRP, ADA, DOGE, AVAX y LINK se actualizan por el WebSocket público de Binance, sin cuenta ni clave. Los fundamentales corresponden al último reporte disponible. Si la fuente falla para un activo, la ficha se marca como **simulada**. No es asesoramiento financiero. Meridiano no está afiliado a Yahoo, Binance ni a Investing.com.
 
 **Edición Ronda C:** 120 activos, formularios oficiales de la SEC con enlace a EDGAR, tres guías nuevas y ocho cripto en tiempo real. Todo sigue siendo gratuito, sin anuncios y sin registro.
@@ -43,7 +47,7 @@ Sin frameworks de UI, sin bundler y sin dependencias de cliente. El frontend pes
 ## Arranque rápido
 
 ```powershell
-cd "C:\Users\Guigarmon3\Desktop\opencode project\meridiano"
+cd "D:\opencode project\Proyectos-Pequenos\meridiano"
 
 # 1. Dependencias (idealmente en un entorno virtual)
 python -m venv .venv
@@ -112,7 +116,7 @@ La versión pública se sirve desde el Worker `portfolio-2026` de Cloudflare, en
 Para publicar:
 
 ```powershell
-cd "C:\Users\Guigarmon3\Desktop\opencode project\portfolio-2026"
+cd "D:\opencode project\Proyectos-Importantes\portfolio-2026"
 npm run deploy
 ```
 
