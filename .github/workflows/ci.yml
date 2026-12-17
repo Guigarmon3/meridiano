@@ -19,10 +19,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Descarga el repositorio
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Prepara Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.14"
           cache: pip
@@ -35,7 +35,7 @@ jobs:
         run: python -m unittest discover -s tests
 
       - name: Prepara Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 24
 
