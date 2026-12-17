@@ -1,5 +1,7 @@
 # Meridiano
 
+> 🤖 **100 % IA:** proyecto desarrollado íntegramente con inteligencia artificial.
+
 **El mercado, explicado.** Un laboratorio de inversión gratuito, sin anuncios y sin muros de pago. Todo se puede leer sin registro y sin cuenta; la cartera, la watchlist y las alertas de precio viven solo en tu navegador. Cada precio, ratio y herramienta viene con su definición, su fórmula, cómo se interpreta, un ejemplo y su letra pequeña.
 
 **App:** <https://guigarmon3.online/investing/>
